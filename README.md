@@ -1,6 +1,7 @@
 # sec-redline
 
 [![CI](https://github.com/convexityos/sec-redline/actions/workflows/ci.yml/badge.svg)](https://github.com/convexityos/sec-redline/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/sec-redline?style=flat-square)](https://pypi.org/project/sec-redline/)
 [![Release](https://img.shields.io/github/v/release/convexityos/sec-redline?style=flat-square)](https://github.com/convexityos/sec-redline/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 
@@ -22,7 +23,7 @@ Comparing consecutive SEC filings looks easy until real EDGAR documents break na
 ## Install
 
 ```bash
-pip install git+https://github.com/convexityos/sec-redline.git
+pip install sec-redline
 ```
 
 Or run directly from a clone with zero dependencies:

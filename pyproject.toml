@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec-redline"
+version = "0.1.0"
+description = "Deterministic, zero-LLM SEC 10-K and 10-Q section isolator, sentence-level redliner, and keyword-delta scorer. Pure Python stdlib."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "ConvexityOS", email = "hello@convexityos.com" }]
+dependencies = []
+keywords = [
+  "sec",
+  "edgar",
+  "10-k",
+  "10-q",
+  "redline",
+  "diff",
+  "finance",
+  "quant",
+  "filings",
+  "convexity",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Typing :: Typed",
+]
+
+[project.scripts]
+sec-redline = "sec_redline.cli:main"
+
+[project.urls]
+Homepage = "https://convexityos.com"
+Repository = "https://github.com/convexityos/sec-redline"
+Issues = "https://github.com/convexityos/sec-redline/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sec_redline = ["py.typed"]
